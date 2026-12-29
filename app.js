@@ -82,17 +82,23 @@
     "ic-cat-chinese":
       '<svg viewBox="0 0 64 64" class="art"><ellipse cx="32" cy="52" rx="24" ry="6" fill="#C98B2E"/><path d="M8 44h48v6c0 2-11 4-24 4S8 52 8 50z" fill="#E8B04A"/><path d="M12 44h40l-4-8H16z" fill="#F3C969"/><circle cx="24" cy="34" r="10" fill="#FFF7E8" stroke="#D9B98A" stroke-width="1.8"/><circle cx="40" cy="35" r="9" fill="#FFF7E8" stroke="#D9B98A" stroke-width="1.8"/><path d="M24 26c1.5 2 3 2.6 4.6 2.6M40 28.5c1.2 1.6 2.4 2 3.6 2" stroke="#D9B98A" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>',
 
-    "ic-cat-meat":
-      '<svg viewBox="0 0 64 64" class="art"><path d="M13 57L49 13" stroke="#B98B5E" stroke-width="3.4" stroke-linecap="round"/><rect x="31" y="12" width="18" height="14" rx="6" fill="#B5651D" transform="rotate(-51 40 19)"/><rect x="20" y="24" width="18" height="14" rx="6" fill="#C77B3B" transform="rotate(-51 29 31)"/><rect x="9" y="36" width="18" height="14" rx="6" fill="#B5651D" transform="rotate(-51 18 43)"/><circle cx="42" cy="31" r="4" fill="#4CAF50"/><circle cx="29" cy="47" r="4" fill="#4CAF50"/></svg>',
+    "ic-cat-yakiniku":
+      '<svg viewBox="0 0 64 64" class="art"><path d="M13 57L49 13" stroke="#B98B5E" stroke-width="3.4" stroke-linecap="round"/><rect x="31" y="12" width="18" height="14" rx="6" fill="#9B4A1E" transform="rotate(-51 40 19)"/><rect x="20" y="24" width="18" height="14" rx="6" fill="#C77B3B" transform="rotate(-51 29 31)"/><rect x="9" y="36" width="18" height="14" rx="6" fill="#9B4A1E" transform="rotate(-51 18 43)"/><circle cx="42" cy="31" r="4" fill="#4CAF50"/><circle cx="29" cy="47" r="4" fill="#4CAF50"/></svg>',
+
+    "ic-cat-yoshoku":
+      '<svg viewBox="0 0 64 64" class="art"><ellipse cx="32" cy="55" rx="25" ry="5" fill="#E0C7A6"/><path d="M9 27c0-8 10-15 23-15s23 7 23 15z" fill="#E8A64A"/><path d="M13 25c3-6 9-9 17-9M46 15c2 1 4 2 5 4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".55"/><circle cx="22" cy="17" r="1.6" fill="#FFF3D6"/><circle cx="33" cy="14" r="1.6" fill="#FFF3D6"/><circle cx="42" cy="19" r="1.6" fill="#FFF3D6"/><path d="M8 27h48l-3 8H11z" fill="#7DB85C"/><path d="M11 35h42l-2 7H13z" fill="#9B4A1E"/><path d="M13 42h38l-5 7c-4 2-24 2-28 0z" fill="#E8A64A"/><path d="M12 30l6 4 5-4 5 4 5-4 5 4 5-4 5 4 4-4" stroke="#5E9B44" stroke-width="2.2" fill="none" stroke-linejoin="round"/></svg>',
+
+    "ic-cat-washoku":
+      '<svg viewBox="0 0 64 64" class="art"><ellipse cx="32" cy="55" rx="22" ry="4.5" fill="#D9C8B4"/><rect x="8" y="27" width="48" height="7" rx="3.5" fill="#3F6B34"/><path d="M8 32h48c0 13-10 21-24 21S8 45 8 32z" fill="#5E8C4A"/><ellipse cx="32" cy="32" rx="22" ry="4.5" fill="#F3EEDF"/><path d="M18 31c4-3 9-3 13 0s9 3 14 0" stroke="#C9B37A" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M20 36c4-2 9-2 13 0s9 2 13 0" stroke="#C9B37A" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M44 10l8-4M40 15l12-6" stroke="#8A5A32" stroke-width="3" stroke-linecap="round"/><ellipse cx="32" cy="21" rx="6" ry="3" fill="#B9D59E"/></svg>',
+
+    "ic-cat-curry":
+      '<svg viewBox="0 0 64 64" class="art"><ellipse cx="32" cy="52" rx="26" ry="7" fill="#E5D8C4"/><ellipse cx="32" cy="49" rx="24" ry="8" fill="#fff" stroke="#D9C8B4" stroke-width="2"/><path d="M15 42c0-7 6-12 13-12 7 0 11 4 13 8 4 0 8 3 8 7 0 4-6 7-17 7-11 0-17-3-17-10z" fill="#B5721C"/><path d="M30 45c4-2 9-2 14 0" stroke="#D89B3A" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M14 45c0-3 3-5 6-6 2-5 6-8 11-8" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="22" cy="31" r="4" fill="#F2C94C"/><circle cx="44" cy="28" r="3" fill="#D64545"/><path d="M48 10c2 3 2 6 0 9M54 12c3 1 4 4 3 7" stroke="#C9BBA6" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>',
 
     "ic-cat-cafe":
       '<svg viewBox="0 0 64 64" class="art"><ellipse cx="30" cy="54" rx="21" ry="4.5" fill="#D9C8B4"/><path d="M11 25h30v14c0 8-6 12-15 12s-15-4-15-12z" fill="#fff" stroke="#7A6A58" stroke-width="2.4"/><path d="M41 29h4c5 0 8 3.5 8 7.5S50 44 44 44h-3" fill="none" stroke="#7A6A58" stroke-width="2.4"/><path d="M18 16c2-3 2-5 0-7M26 16c2-3 2-5 0-7" stroke="#C9B8A6" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="48" cy="49" r="8.5" fill="#F2503F"/><path d="M48 41c1.2-3 4.4-4.2 7-3.2" stroke="#4CAF50" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="45" cy="46" rx="2" ry="2.6" fill="#fff" opacity=".35"/></svg>',
 
     "ic-cat-shop":
       '<svg viewBox="0 0 64 64" class="art"><rect x="12" y="26" width="40" height="28" rx="4" fill="#FFF7E8" stroke="#27AE60" stroke-width="2.4"/><path d="M8 26h48l-4-12H12z" fill="#27AE60"/><path d="M18 14v12M26 14v12M34 14v12M42 14v12M50 14v12" stroke="#fff" stroke-width="3" opacity=".65"/><rect x="19" y="33" width="10" height="12" rx="2" fill="#FFD43B"/><rect x="34" y="33" width="12" height="21" rx="2" fill="#CDEFEA"/><circle cx="40" cy="43" r="1.6" fill="#27AE60"/></svg>',
-
-    "ic-cat-stay":
-      '<svg viewBox="0 0 64 64" class="art"><path d="M48 8a9 9 0 1 0 7 15 7.5 7.5 0 0 1-7-15z" fill="#FFCF33"/><rect x="6" y="22" width="11" height="26" rx="4.5" fill="#0E8C80"/><rect x="6" y="38" width="52" height="10" rx="4" fill="#12A594"/><rect x="16" y="29" width="16" height="10" rx="4.5" fill="#fff"/><path d="M34 30h18c5.5 0 8 3.5 8 8v1H34z" fill="#CDEFEA"/><rect x="10" y="47" width="6" height="9" rx="2.5" fill="#0E8C80"/><rect x="48" y="47" width="6" height="9" rx="2.5" fill="#0E8C80"/></svg>',
 
     "ic-heart-big":
       '<svg viewBox="0 0 64 64" class="art"><path d="M32 56S7 42 7 24.5C7 15 14.5 8 23.5 8c4 0 7 1.6 8.5 3.4C33.5 9.6 36.5 8 40.5 8 49.5 8 57 15 57 24.5 57 42 32 56 32 56z" fill="#F2503F"/><path d="M17 24c0-5 3.4-8.4 7.6-9" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"/></svg>'
@@ -195,7 +201,14 @@
     });
     const sort = state.sort;
     if (sort === "rating") {
+      // Tabelog score first (descending), then Google rating for the rest.
       list.sort((a, b) => {
+        const ta = a.rating != null ? 1 : 0;
+        const tb = b.rating != null ? 1 : 0;
+        if (ta !== tb) return tb - ta;
+        if (ta) {
+          return b.rating - a.rating || (b.googleReviews || 0) - (a.googleReviews || 0) || a.no - b.no;
+        }
         const ra = a.googleRating != null ? Number(a.googleRating) : -1;
         const rb = b.googleRating != null ? Number(b.googleRating) : -1;
         return rb - ra || (b.googleReviews || 0) - (a.googleReviews || 0) || a.no - b.no;
@@ -520,7 +533,7 @@
           '<div class="sheet-grip"></div>' +
           '<div class="sheet-head"><h2>어떤 순서로 볼까요?</h2><button class="close" type="button" data-close aria-label="닫기">' + IC.x + "</button></div>" +
           '<ul class="opt-list">' + rows + "</ul>" +
-          '<p style="font-size:12.5px;color:#6b645a;padding:12px 6px 0;line-height:1.6">‘가까운 순’은 지금 있는 위치를 한 번 물어봐요. 허용하지 않아도 다른 기능은 그대로 쓸 수 있어요.</p>'
+          '<p style="font-size:12.5px;color:#6b645a;padding:12px 6px 0;line-height:1.6">‘타베로그 평점 높은 순’은 타베로그 평점이 확인된 가게를 먼저 점수 순으로, 그다음 구글 평점 순으로 보여줘요. ‘가까운 순’은 지금 있는 위치를 한 번 물어봐요.</p>'
         );
       }
       case "random": {
